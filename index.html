@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
   <head>
     <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
@@ -15,4 +15,345 @@
   <body class="impact">
   </body>
   <script src="terminal.js"></script>
+</html> -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a111c">
+  <meta name="description" content="Ashkan Tavassoli — Full-Stack Web Developer specializing in .NET, C#, Angular, and backend engineering.">
+  <meta property="og:title" content="Ashkan Tavassoli | Full-Stack Developer">
+  <meta property="og:description" content="Full-stack web developer focused on .NET, Angular, APIs, and software architecture.">
+  <meta property="og:type" content="website">
+  <title>Ashkan Tavassoli — Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jquery.terminal@2.48.2/css/jquery.terminal.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Ashkan Tavassoli home">
+        <span class="brand-mark">AT<span>.</span></span>
+        <span class="brand-name">Ashkan Tavassoli</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#terminal">Terminal</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section-pad" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> FULL-STACK WEB DEVELOPER</div>
+          <h1>Building useful things<br>for the <span class="gradient-text">web.</span></h1>
+          <p class="hero-lead">
+            I’m Ashkan — a developer focused on building reliable backend systems,
+            clean APIs, and thoughtful web experiences with <strong>.NET</strong> and <strong>Angular</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="#terminal"><span class="button-terminal-icon">&gt;_</span> Try the terminal</a>
+          </div>
+          <div class="hero-meta">
+            <span><span class="meta-line"></span> Based in the United States</span>
+            <a href="mailto:ashkan.tavassoli.2005@gmail.com">ashkan.tavassoli.2005@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="hero-art" data-reveal aria-label="Decorative code and technology illustration">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-glow"></div>
+          <div class="code-window">
+            <div class="window-top">
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <span>developer.config</span>
+              <span class="window-lock">●</span>
+            </div>
+            <div class="code-body" aria-hidden="true">
+              <div><span class="code-line">01</span> <span class="code-purple">const</span> <span class="code-blue">developer</span> = {</div>
+              <div><span class="code-line">02</span> &nbsp; name: <span class="code-green">"Ashkan"</span>,</div>
+              <div><span class="code-line">03</span> &nbsp; focus: [</div>
+              <div><span class="code-line">04</span> &nbsp; &nbsp; <span class="code-green">".NET"</span>,</div>
+              <div><span class="code-line">05</span> &nbsp; &nbsp; <span class="code-green">"Angular"</span>,</div>
+              <div><span class="code-line">06</span> &nbsp; &nbsp; <span class="code-green">"Architecture"</span></div>
+              <div><span class="code-line">07</span> &nbsp; ],</div>
+              <div><span class="code-line">08</span> &nbsp; mindset: <span class="code-green">"Build with purpose"</span></div>
+              <div><span class="code-line">09</span> };</div>
+              <div class="code-cursor-row"><span class="code-line">10</span> <span class="cursor-block"></span></div>
+            </div>
+            <div class="window-footer"><span class="footer-status"></span> Ready to build <span class="footer-lang">TypeScript</span></div>
+          </div>
+          <div class="floating-chip chip-dotnet"><span class="chip-symbol">C#</span><span>.NET</span></div>
+          <div class="floating-chip chip-angular"><span class="angular-symbol">A</span><span>Angular</span></div>
+          <div class="floating-chip chip-api"><span class="api-symbol">{ }</span><span>REST APIs</span></div>
+        </div>
+      </div>
+      <div class="container hero-bottom" data-reveal>
+        <span class="scroll-note">SCROLL TO EXPLORE</span>
+        <div class="hero-bottom-rule"></div>
+        <span class="hero-index">01 / 05</span>
+      </div>
+    </section>
+
+    <!-- INTRO / FOCUS -->
+    <section class="intro section-pad" id="about">
+      <div class="container intro-grid">
+        <div class="section-kicker" data-reveal>
+          <span class="kicker-number">01</span>
+          <span>ABOUT</span>
+        </div>
+        <div class="intro-content" data-reveal>
+          <h2>From backend logic to the interface people use.</h2>
+          <p>
+            I enjoy working across the stack: shaping backend services, designing REST APIs,
+            connecting distributed systems, and bringing the experience together in the frontend.
+            My current work centers on <strong>ASP.NET Core, C#, Angular, and TypeScript</strong>,
+            supported by an interest in clean architecture and maintainable systems.
+          </p>
+          <div class="focus-row">
+            <div class="focus-item"><span class="focus-index">01</span><span>Backend engineering</span></div>
+            <div class="focus-item"><span class="focus-index">02</span><span>Modern frontend</span></div>
+            <div class="focus-item"><span class="focus-index">03</span><span>System architecture</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="work section-pad" id="work">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-kicker"><span class="kicker-number">02</span><span>SELECTED WORK</span></div>
+          <div class="heading-row">
+            <h2>Projects with a purpose<span class="accent-period">.</span></h2>
+            <a class="text-link" href="https://github.com/ashykng" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="section-description">A selection of web applications and experiments across backend, frontend, and hardware.</p>
+        </div>
+
+        <div class="featured-projects">
+          <article class="project-card project-primary" data-reveal>
+            <div class="project-visual reservation-visual">
+              <div class="visual-topline"><span>PRODUCT / 01</span><span>WEB PLATFORM</span></div>
+              <div class="booking-ui">
+                <div class="booking-brand"><span class="booking-brand-icon">n</span><span>nobatban</span><span class="booking-menu">•••</span></div>
+                <div class="booking-title">Find your next<br><b>appointment.</b></div>
+                <div class="booking-search"><span>⌕</span> Search salons and services <span class="search-arrow">↗</span></div>
+                <div class="booking-categories"><i>Hair</i><i>Beauty</i><i>Care</i></div>
+                <div class="booking-card-row"><span class="booking-avatar avatar-one">S</span><span class="booking-card-copy"><b>Studio appointment</b><small>Choose a service · Pick a time</small></span><span class="booking-card-arrow">↗</span></div>
+              </div>
+              <div class="visual-caption">A booking experience concept</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>01 — FULL-STACK APPLICATION</span><span class="project-year">INDEPENDENT PROJECT</span></div>
+              <h3>Reservation <span class="project-subtitle">(Nobatban)</span></h3>
+              <p>A salon discovery and appointment platform built around service listings, staff scheduling, availability, and bookings.</p>
+              <div class="tag-list"><span>ASP.NET Core</span><span>YARP</span><span>Next.js</span><span>PostgreSQL</span><span>Redis</span><span>.NET Aspire</span></div>
+              <a class="project-link" href="https://github.com/ashykng/Reservation" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-secondary" data-reveal>
+            <div class="project-visual soft98-visual">
+              <div class="visual-topline"><span>INTERFACE / 02</span><span>ANGULAR</span></div>
+              <div class="soft98-ui" dir="rtl">
+                <div class="soft98-header"><b>سافت ۹۸</b><span>نرم افزار · اخبار · آموزش</span><i>☰</i></div>
+                <div class="soft98-banner"><span>دنیای نرم افزار</span><b>دانلود و معرفی برنامه‌ها</b></div>
+                <div class="soft98-search">جستجو در سایت <span>⌕</span></div>
+                <div class="soft98-items"><i>نرم افزار</i><i>بازی</i><i>موبایل</i><i>اخبار</i></div>
+                <div class="soft98-list"><span class="soft-tile">APP</span><span class="soft-tile">WEB</span><span class="soft-tile">DEV</span></div>
+              </div>
+              <div class="visual-caption">RTL interface exploration</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span>02 — FRONTEND INTERFACE</span><span class="project-year">ANGULAR PROJECT</span></div>
+              <h3>Soft98 Angular</h3>
+              <p>An Angular recreation of a Persian software portal, featuring RTL navigation, software and news listings, and client-side search.</p>
+              <div class="tag-list"><span>Angular</span><span>TypeScript</span><span>PrimeNG</span><span>RxJS</span><span>Tailwind CSS</span></div>
+              <a class="project-link" href="https://github.com/ashykng/soft98-angular" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="other-work-heading" data-reveal><span>MORE EXPERIMENTS</span><span class="other-work-line"></span><span>03 — 06</span></div>
+        <div class="mini-project-grid">
+          <article class="mini-project" data-reveal>
+            <div class="mini-project-icon icon-java">J<span>FX</span></div>
+            <div><h3>Java Spring E-commerce</h3><p>E-commerce app with authentication, product management, and cart functionality.</p><a href="https://github.com/ashykng/java-spring-e-commerce" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+            <span class="mini-arrow">↗</span>
+          </article>
+          <article class="mini-project" data-reveal>
+            <div class="mini-project-icon icon-desk">▦</div>
+            <div><h3>JavaFX Student Management</h3><p>Desktop CRUD application with file-based storage.</p><a href="https://github.com/ashykng/javafx-student-management" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+            <span class="mini-arrow">↗</span>
+          </article>
+          <article class="mini-project" data-reveal>
+            <div class="mini-project-icon icon-home">⌂</div>
+            <div><h3>Smart Home Automation</h3><p>ESP32 prototype with HTTP API, React dashboard, and Cordova wrapper.</p><a href="https://github.com/ashykng/smart-home" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+            <span class="mini-arrow">↗</span>
+          </article>
+          <article class="mini-project" data-reveal>
+            <div class="mini-project-icon icon-auto">◉</div>
+            <div><h3>Auto Bin</h3><p>Touch-free bin lid prototype using ultrasonic detection and a servo motor.</p><a href="https://github.com/ashykng/auto-bin" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+            <span class="mini-arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience section-pad" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-side" data-reveal>
+          <div class="section-kicker"><span class="kicker-number">03</span><span>EXPERIENCE</span></div>
+          <h2>Where I’ve<br>been building<span class="accent-period">.</span></h2>
+          <p>Work, learning, and independent development that have shaped how I approach software.</p>
+        </div>
+        <div class="timeline" data-reveal>
+          <article class="timeline-item current-item">
+            <div class="timeline-marker"><span></span></div>
+            <div class="timeline-content">
+              <div class="timeline-date">FEB 2026 — PRESENT <span class="current-label">CURRENT</span></div>
+              <h3>Full Stack Developer</h3>
+              <div class="timeline-company">Azarbaijan Software Developers (ASD)</div>
+              <ul>
+                <li>Develop government-sector applications using ASP.NET Core, C#, Angular, and TypeScript.</li>
+                <li>Build modular backend features following Clean Architecture principles.</li>
+                <li>Contribute to a microservices environment using Redis and API Gateway infrastructure.</li>
+                <li>Integrate Angular applications with distributed APIs and a separately deployed identity service.</li>
+              </ul>
+              <div class="tag-list"><span>C#</span><span>ASP.NET Core</span><span>Angular</span><span>Redis</span><span>Microservices</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"><span></span></div>
+            <div class="timeline-content">
+              <div class="timeline-date">FEB 2024 — JAN 2026</div>
+              <h3>Professional Development</h3>
+              <div class="timeline-company">Independent Learning & Projects</div>
+              <ul>
+                <li>Developed skills across Angular, React, Next.js, .NET, and backend API development.</li>
+                <li>Explored software architecture, database integration, and cross-platform projects.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"><span></span></div>
+            <div class="timeline-content">
+              <div class="timeline-date">MAY 2023 — JAN 2024</div>
+              <h3>Python Developer</h3>
+              <div class="timeline-company">Mozayedegar</div>
+              <ul>
+                <li>Developed dynamic web interfaces and REST APIs using HTML, CSS, JavaScript, Django, and Flask.</li>
+                <li>Documented APIs with Swagger and automated data collection using BeautifulSoup and Selenium.</li>
+                <li>Stored collected data in PostgreSQL and deployed containerized applications with Docker.</li>
+              </ul>
+              <div class="tag-list"><span>Python</span><span>Django</span><span>Flask</span><span>PostgreSQL</span><span>Docker</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section-pad" id="skills">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-kicker"><span class="kicker-number">04</span><span>TOOLKIT</span></div>
+          <h2>Tools I work with<span class="accent-period">.</span></h2>
+          <p class="section-description">A practical mix of technologies for building across the stack.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal><div class="skill-card-top"><span class="skill-symbol">01</span><span class="skill-card-label">CLIENT SIDE</span></div><h3>Frontend</h3><p>Interfaces, application state, and responsive experiences.</p><div class="skill-tags"><span>Angular</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Tailwind</span><span>Bootstrap</span><span>PrimeNG</span></div></article>
+          <article class="skill-card" data-reveal><div class="skill-card-top"><span class="skill-symbol">02</span><span class="skill-card-label">SERVER SIDE</span></div><h3>Backend</h3><p>APIs, application services, and backend workflows.</p><div class="skill-tags"><span>C#</span><span>ASP.NET Core</span><span>Python</span><span>Django</span><span>DRF</span><span>Flask</span><span>Java</span><span>Spring Boot</span><span>REST APIs</span></div></article>
+          <article class="skill-card" data-reveal><div class="skill-card-top"><span class="skill-symbol">03</span><span class="skill-card-label">FOUNDATIONS</span></div><h3>Architecture</h3><p>Patterns and infrastructure for maintainable systems.</p><div class="skill-tags"><span>Clean Architecture</span><span>Microservices</span><span>API Gateway</span><span>Identity Services</span><span>Swagger / OpenAPI</span></div></article>
+          <article class="skill-card" data-reveal><div class="skill-card-top"><span class="skill-symbol">04</span><span class="skill-card-label">DATA & DELIVERY</span></div><h3>Data & DevOps</h3><p>Persistence, containers, and development tooling.</p><div class="skill-tags"><span>PostgreSQL</span><span>Redis</span><span>MySQL</span><span>SQLite</span><span>Docker</span><span>Docker Compose</span><span>Kubernetes</span><span>.NET Aspire</span><span>Git</span><span>Linux</span></div></article>
+        </div>
+        <div class="additional-skills" data-reveal><span>ALSO EXPLORED</span><p>Kotlin Multiplatform <i>·</i> JavaFX <i>·</i> Cordova <i>·</i> BeautifulSoup <i>·</i> Selenium <i>·</i> ESP32 <i>·</i> Arduino</p></div>
+      </div>
+    </section>
+
+    <!-- TERMINAL -->
+    <section class="terminal-section section-pad" id="terminal">
+      <div class="container terminal-grid">
+        <div class="terminal-copy" data-reveal>
+          <div class="section-kicker"><span class="kicker-number">05</span><span>INTERACTIVE MODE</span></div>
+          <h2>Prefer the<br><span class="gradient-text">command line?</span></h2>
+          <p>Explore my portfolio the developer way. Run a command to inspect my skills, projects, experience, or contact details.</p>
+          <div class="command-list">
+            <button type="button" data-terminal-command="help">help <span>show commands</span></button>
+            <button type="button" data-terminal-command="projects">projects <span>browse my work</span></button>
+            <button type="button" data-terminal-command="skill">skill <span>view my toolkit</span></button>
+            <button type="button" data-terminal-command="contact">contact <span>get in touch</span></button>
+          </div>
+        </div>
+        <div class="terminal-shell" data-reveal>
+          <div class="terminal-titlebar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span class="terminal-title">ashkan@portfolio: ~</span>
+            <span class="terminal-live"><i></i> ONLINE</span>
+          </div>
+          <div id="terminal-window" aria-label="Interactive portfolio terminal"></div>
+          <div class="terminal-hint"><span>↵</span> Enter a command · Try <b>help</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education section-pad" id="education">
+      <div class="container education-row" data-reveal>
+        <div class="section-kicker"><span class="kicker-number">+</span><span>EDUCATION</span></div>
+        <div class="education-main"><h2>University of Tabriz</h2><p>Bachelor’s Degree in Computer Engineering</p></div>
+        <div class="education-date">OCT 2023 — PRESENT</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-inner" data-reveal>
+        <div class="section-kicker"><span class="kicker-number">↗</span><span>LET’S CONNECT</span></div>
+        <h2>Have a project<br>in mind<span class="gradient-text">?</span></h2>
+        <p>I’m always glad to connect with people building thoughtful software.</p>
+        <a class="contact-email" href="mailto:ashkan.tavassoli.2005@gmail.com">ashkan.tavassoli.2005@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/ashykng" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/ashykng/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/ashykng/ashykng/raw/ashykng.github.io/Ashkan%20Tavassoli.pdf" target="_blank" rel="noopener noreferrer">Resume <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">AT<span>.</span></span><span class="brand-name">Ashkan Tavassoli</span></a>
+      <span>Designed & built with curiosity.</span>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery.terminal@2.48.2/js/jquery.terminal.min.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>
